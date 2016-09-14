@@ -56,5 +56,5 @@
 7. git tag last_p4_submit correctly according to the command prompt.
 
 ## BE ATTENTION
-1. Please always run git p4 under the **root** directory, where you ran the command git p4 clone at, in this case is ~/gitprojs/gitp4. Because the file paths are calculated base on this, I'm lazy just don't want to make it more complicated to support run it in any sub directories :)
-2. A log file named gitp4.log is just at the **root** directory, you can check this for details.
+1. Please always run git p4 under the **root** directory, where you ran the command git p4 clone at, in this case is ~/gitprojs/gitp4. Because the file paths are calculated base on this, I'm lazy and just don't want to make it more complicated to support run it in any sub directories :)
+2. A log file named gitp4.log is just at the **root** directory, you can check that for details.
