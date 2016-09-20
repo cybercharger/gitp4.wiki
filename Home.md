@@ -23,7 +23,7 @@
 `[alias]`
         `p4=!~/bin/gitp4.sh`
 3. vim ~/bin/gitp4.sh and input
-`$JAVA8_HOME/jre/bin/java -jar ~/bin/gitp4-1.0-all.jar`, $JAVA8_HOME is where I installed java 8 on my computer;
+`$JAVA8_HOME/jre/bin/java -jar ~/bin/gitp4-1.0.0.0-jar-with-dependencies.jar`, $JAVA8_HOME is where I installed java 8 on my computer;
 4. save the file
 
 ## Preparation
