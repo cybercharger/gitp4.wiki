@@ -55,6 +55,29 @@
 6. submit the code in p4;
 7. git tag last_p4_submit correctly according to the command prompt.
 
+## Profile
+Multiple profile are supported since v1.0.3. For example, you have complicated P4 branch strategy for PROD release, so you can create multiple profile under .gitp4/ directory to handle multiple scenarios. Profile is the prefix of 'config' file, say, you can create test.config beside the original config, and specify it by providing `-p/--profile test` to use another configuration.
+
+config
+````````````````
+    gitp4.submit.ignore=.gitp4\\config
+    gitp4.viewmap=dir/,dir2/dir3/,dirN/
+    gitp4.submit.branch=master
+    gitp4.last.sync=313572
+    gitp4.sync.branch=p4-integ
+    gitp4.p4repo=//your/project/dev/path/...
+````````````````
+test.config
+````````````````
+    gitp4.submit.ignore=.gitp4\\config
+    gitp4.viewmap=dir/,dir2/dir3/,dirN/
+    gitp4.submit.branch=master
+    gitp4.last.sync=313572
+    gitp4.sync.branch=p4-integ
+    gitp4.p4repo=//your/project/dev/path/...
+````````````````
+
+
 ## BE ATTENTION
 1. Please always run git p4 under the **root** directory, where you ran the command git p4 clone at, in this case is ~/gitprojs/gitp4. Because the file paths are calculated base on this, I'm lazy and just don't want to make it more complicated to support run it in any sub directories :)
 2. A log file named gitp4.log is just at the **root** directory, you can check that for details.
