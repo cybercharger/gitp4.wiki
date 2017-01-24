@@ -23,7 +23,7 @@
 `[alias]`
         `p4=!~/bin/gitp4.sh`
 3. vim ~/bin/gitp4.sh and input
-`$JAVA8_HOME/jre/bin/java -jar ~/bin/gitp4-1.0.0.0-jar-with-dependencies.jar`, $JAVA8_HOME is where I installed java 8 on my computer;
+`$JAVA8_HOME/jre/bin/java -jar ~/bin/gitp4-2.0.0-jar-with-dependencies.jar ${1+"$@"}`, $JAVA8_HOME is where I installed java 8 on my computer. Pay more attention to this  ${1+"$@"}, $* doesn't work well here, because if you pass in some command arguments like --message "this is just a comment", the quotes won't work as you expected but separated by whitespace by shell.
 4. save the file
 
 ## Preparation
